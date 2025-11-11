@@ -1,0 +1,5 @@
+# Asignaciones y expresiones; cada sentencia termina en ';'
+x = 2 + 3 * 4;
+y = (1 + 2) * (3 + 4) / 7;
+x + y * 2;
+z = x / (3 - 1) + y;
