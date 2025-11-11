@@ -38,6 +38,3 @@ Salida esperada (resumen):
 - Cálculo automático de F, S y P a partir de la gramática
 - Construcción del AST y **evaluación por atributos sintetizados**
 - **ETDS** (acciones semánticas embebidas y versión limpia en `docs/etds.md`)
-
-## Licencia
-MIT
